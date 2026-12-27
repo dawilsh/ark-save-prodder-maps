@@ -18,6 +18,6 @@ lives here.
 
 ## The maps
 
-Flown and stitched from the game into a photo-mosaic of each map. They are my own work.
-ARK: Survival Ascended is Studio Wildcard's; this is unofficial and not affiliated with
-them.
+Astraeos is photographed top-down in the ASA DevKit. The rest are flown and stitched from
+the game. The images are my own work. ARK: Survival Ascended is Studio Wildcard's; this is
+unofficial and not affiliated with them.
